@@ -1,0 +1,73 @@
+export const dashboardStats = {
+  totalLogs: 15234,
+  blockedIPs: 342,
+  todayWarnings: 28,
+  systemStatus: 'active',
+};
+
+export const recentActivity = [
+  {
+    id: 1,
+    timestamp: '2026-02-04 14:32:15',
+    sourceIp: '192.168.1.105',
+    action: 'blocked',
+    severity: 'danger',
+    message: '의심스러운 접근 시도 차단',
+  },
+  {
+    id: 2,
+    timestamp: '2026-02-04 14:30:42',
+    sourceIp: '10.0.0.45',
+    action: 'allowed',
+    severity: 'success',
+    message: '정상 트래픽 허용',
+  },
+  {
+    id: 3,
+    timestamp: '2026-02-04 14:28:09',
+    sourceIp: '172.16.0.88',
+    action: 'blocked',
+    severity: 'warning',
+    message: '비정상 포트 스캔 감지',
+  },
+  {
+    id: 4,
+    timestamp: '2026-02-04 14:25:33',
+    sourceIp: '192.168.1.200',
+    action: 'allowed',
+    severity: 'success',
+    message: '인증된 사용자 접근',
+  },
+  {
+    id: 5,
+    timestamp: '2026-02-04 14:22:18',
+    sourceIp: '203.0.113.45',
+    action: 'blocked',
+    severity: 'danger',
+    message: 'DDoS 공격 패턴 감지',
+  },
+  {
+    id: 6,
+    timestamp: '2026-02-04 14:19:56',
+    sourceIp: '10.0.0.12',
+    action: 'allowed',
+    severity: 'success',
+    message: '내부 네트워크 통신',
+  },
+  {
+    id: 7,
+    timestamp: '2026-02-04 14:17:41',
+    sourceIp: '198.51.100.23',
+    action: 'blocked',
+    severity: 'warning',
+    message: 'SQL Injection 시도 차단',
+  },
+  {
+    id: 8,
+    timestamp: '2026-02-04 14:15:22',
+    sourceIp: '192.168.1.50',
+    action: 'allowed',
+    severity: 'info',
+    message: '일반 HTTP 요청',
+  },
+];
